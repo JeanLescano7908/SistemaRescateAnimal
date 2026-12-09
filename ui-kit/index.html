@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design System - Rescate Animal</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="contenedor">
+        <h1>Design System - Rescate Animal</h1>
+        <p>Biblioteca de componentes visuales del Sistema de Control de Rescate y Adopción Animal.</p>
+    </header>
+
+    <main class="contenedor">
+
+        <!-- 1. Botones -->
+
+        <section class="seccion">
+            <h2>1. Botones</h2>
+
+            <div class="grupo-botones">
+                <button type="button" class="btn btn-primario">
+                    Reportar rescate
+                </button>
+
+                <button type="button" class="btn btn-secundario">
+                    Consultar rescates
+                </button>
+
+                <button type="button" class="btn btn-peligro">
+                    Eliminar reporte
+                </button>
+            </div>
+        </section>
+
+        <!-- 2. Formularios -->
+
+        <section class="seccion">
+            <h2>2. Campos de formulario</h2>
+
+            <form>
+                <div class="form-grupo">
+                    <label for="nombre">Nombre del animal:</label>
+                    <input type="text" id="nombre" name="nombre" class="form-control" placeholder="Ejemplo: Max">
+                </div>
+
+                <div class="form-grupo">
+                    <label for="categoria">Categoría:</label>
+                    <select id="categoria" name="categoria" class="form-control">
+                        <option value="">Seleccione una categoría</option>
+                        <option value="perros">Perros</option>
+                        <option value="gatos">Gatos</option>
+                        <option value="fauna">Fauna Silvestre</option>
+                    </select>
+                </div>
+            </form>
+        </section>
+
+        <!-- 3. Tarjetas -->
+
+        <section class="seccion">
+            <h2>3. Tarjetas de animales</h2>
+
+            <div class="grupo-tarjetas">
+
+                <article class="card">
+                    <h3>Max</h3>
+                    <p><strong>Código:</strong> R001</p>
+                    <p><strong>Categoría:</strong> Perro</p>
+                    <p><strong>Estado:</strong> En atención veterinaria</p>
+                    <span class="badge badge-alta">Alta</span>
+                </article>
+
+                <article class="card">
+                    <h3>Luna</h3>
+                    <p><strong>Código:</strong> R002</p>
+                    <p><strong>Categoría:</strong> Gato</p>
+                    <p><strong>Estado:</strong> En refugio</p>
+                    <span class="badge badge-media">Media</span>
+                </article>
+
+                <article class="card">
+                    <h3>Rocky</h3>
+                    <p><strong>Código:</strong> R004</p>
+                    <p><strong>Categoría:</strong> Perro</p>
+                    <p><strong>Estado:</strong> Disponible para adopción</p>
+                    <span class="badge badge-baja">Baja</span>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- 4. Etiquetas -->
+
+        <section class="seccion">
+            <h2>4. Etiquetas de urgencia (Badges)</h2>
+
+            <span class="badge badge-alta">Alta</span>
+            <span class="badge badge-media">Media</span>
+            <span class="badge badge-baja">Baja</span>
+        </section>
+
+    </main>
+
+    <footer class="contenedor">
+        <p>Actividad 5 - Desarrollo de Sistemas Informáticos</p>
+    </footer>
+
+</body>
+
+</html>

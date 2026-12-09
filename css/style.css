@@ -1,0 +1,232 @@
+/* -----------------------------------------
+   DESIGN SYSTEM - SISTEMA DE RESCATE ANIMAL
+   Actividad 5 - Desarrollo de Sistemas Informáticos
+   -------------------------------------------------- */
+
+/* 1. Variables del Design System */
+
+:root {
+    --color-primario: #166534;
+    --color-secundario: #334155;
+    --color-exito: #15803d;
+    --color-error: #b91c1c;
+    --color-advertencia: #a16207;
+    --color-fondo: #f1f5f9;
+    --color-blanco: #ffffff;
+    --color-texto: #1e293b;
+    --color-borde: #cbd5e1;
+
+    --fuente-base: Arial, Helvetica, sans-serif;
+    --radio-borde: 8px;
+    --espaciado: 16px;
+    --sombra: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* 2. Modelo de cajas y estilos generales */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--fuente-base);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* 3. Componentes: botones */
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 2px solid transparent;
+    border-radius: var(--radio-borde);
+    font-family: var(--fuente-base);
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Botón primario */
+
+.btn-primario {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+}
+
+.btn-primario:hover {
+    background-color: #14532d;
+}
+
+/* Botón secundario */
+
+.btn-secundario {
+    background-color: var(--color-secundario);
+    color: var(--color-blanco);
+}
+
+.btn-secundario:hover {
+    background-color: #1e293b;
+}
+
+/* Botón de peligro */
+
+.btn-peligro {
+    background-color: var(--color-error);
+    color: var(--color-blanco);
+}
+
+.btn-peligro:hover {
+    background-color: #991b1b;
+}
+
+/* Estado de foco accesible */
+
+.btn:focus {
+    outline: 3px solid var(--color-texto);
+    outline-offset: 3px;
+}
+
+/* 4. Componentes: formularios */
+
+.form-grupo {
+    margin-bottom: var(--espaciado);
+}
+
+.form-grupo label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+/* Estilos comunes para campos de formulario */
+
+.form-control {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+    background-color: var(--color-blanco);
+    color: var(--color-texto);
+    font-family: var(--fuente-base);
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Estado de interacción */
+
+.form-control:focus {
+    border-color: var(--color-primario);
+    outline: 2px solid var(--color-primario);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 4px rgba(22, 101, 52, 0.15);
+}
+
+/* Selector de atributo */
+
+input[type="radio"] {
+    accent-color: var(--color-primario);
+}
+
+/* Área de descripción */
+
+textarea.form-control {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* 5. Componentes: tarjetas */
+
+.card {
+    background-color: var(--color-blanco);
+    padding: var(--espaciado);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+    box-shadow: var(--sombra);
+    width: 100%;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: var(--color-primario);
+}
+
+.card p {
+    margin: 8px 0;
+}
+
+/* 6. Componentes: etiquetas de urgencia */
+
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: bold;
+}
+
+/* Urgencia alta */
+
+.badge-alta {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* Urgencia media */
+
+.badge-media {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+/* Urgencia baja */
+
+.badge-baja {
+    background-color: #dcfce7;
+    color: var(--color-primario);
+}
+
+/* 7. Distribución y diseño adaptable */
+
+.contenedor {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: var(--espaciado);
+}
+
+.seccion {
+    margin-bottom: 32px;
+}
+
+.grupo-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.grupo-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--espaciado);
+}
+
+/* Adaptación a pantallas pequeñas */
+
+@media (max-width: 768px) {
+    .grupo-tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .grupo-botones .btn {
+        width: 100%;
+    }
+}
