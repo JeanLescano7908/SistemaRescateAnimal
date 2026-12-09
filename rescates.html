@@ -5,30 +5,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Listado de rescates - Sistema de Rescate Animal</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>Sistema de Control de Rescate y Adopción Animal</h1>
-        <p>Consulta de casos de rescate animal.</p>
+    <!-- Encabezado del sistema -->
+    <header class="encabezado">
+        <div class="contenedor">
+            <h1>Sistema de Control de Rescate y Adopción Animal</h1>
+            <p>Consulta de casos de rescate animal.</p>
+        </div>
     </header>
 
-    <nav aria-label="Navegación principal">
-        <a href="index.html">Inicio</a> |
-        <a href="reportar.html">Reportar rescate</a> |
-        <a href="rescates.html">Ver rescates</a>
+    <!-- Menú de navegación -->
+    <nav class="navegacion" aria-label="Navegación principal">
+        <div class="contenedor menu">
+            <a href="index.html">Inicio</a>
+            <a href="reportar.html">Reportar rescate</a>
+            <a href="rescates.html" aria-current="page">Ver rescates</a>
+        </div>
     </nav>
 
-    <main>
-        <section>
+    <!-- Contenido principal -->
+    <main class="contenedor">
+
+        <section class="seccion card">
             <h2>Listado de rescates</h2>
             <p>
                 A continuación, se presentan casos de ejemplo
                 para demostrar la estructura del sistema.
             </p>
 
-            <table>
+            <table class="tabla-rescates">
                 <caption>Tabla de casos de rescate animal</caption>
 
                 <thead>
@@ -43,44 +52,52 @@
 
                 <tbody>
                     <tr>
-                        <td>R001</td>
-                        <td>Max</td>
-                        <td>Perro</td>
-                        <td>Alta</td>
-                        <td>En atención veterinaria</td>
+                        <td data-label="Código">R001</td>
+                        <td data-label="Animal">Max</td>
+                        <td data-label="Categoría">Perro</td>
+                        <td data-label="Urgencia">
+                            <span class="badge badge-alta">Alta</span>
+                        </td>
+                        <td data-label="Estado">En atención veterinaria</td>
                     </tr>
 
                     <tr>
-                        <td>R002</td>
-                        <td>Luna</td>
-                        <td>Gato</td>
-                        <td>Media</td>
-                        <td>En refugio</td>
+                        <td data-label="Código">R002</td>
+                        <td data-label="Animal">Luna</td>
+                        <td data-label="Categoría">Gato</td>
+                        <td data-label="Urgencia">
+                            <span class="badge badge-media">Media</span>
+                        </td>
+                        <td data-label="Estado">En refugio</td>
                     </tr>
 
                     <tr>
-                        <td>R003</td>
-                        <td>Ave silvestre</td>
-                        <td>Fauna Silvestre</td>
-                        <td>Alta</td>
-                        <td>Pendiente de rescate</td>
+                        <td data-label="Código">R003</td>
+                        <td data-label="Animal">Ave silvestre</td>
+                        <td data-label="Categoría">Fauna Silvestre</td>
+                        <td data-label="Urgencia">
+                            <span class="badge badge-alta">Alta</span>
+                        </td>
+                        <td data-label="Estado">Pendiente de rescate</td>
                     </tr>
 
                     <tr>
-                        <td>R004</td>
-                        <td>Rocky</td>
-                        <td>Perro</td>
-                        <td>Baja</td>
-                        <td>Disponible para adopción</td>
+                        <td data-label="Código">R004</td>
+                        <td data-label="Animal">Rocky</td>
+                        <td data-label="Categoría">Perro</td>
+                        <td data-label="Urgencia">
+                            <span class="badge badge-baja">Baja</span>
+                        </td>
+                        <td data-label="Estado">Disponible para adopción</td>
                     </tr>
                 </tbody>
             </table>
         </section>
 
-        <section>
+        <section class="seccion">
             <h2>Seguimiento de casos</h2>
 
-            <article>
+            <article class="card">
                 <h3>Atención y recuperación</h3>
                 <p>
                     Los casos registrados permiten visualizar
@@ -88,11 +105,15 @@
                 </p>
             </article>
         </section>
+
     </main>
 
-    <footer>
-        <p>Sistema de Rescate Animal - Proyecto académico UTM</p>
-        <p>Contacto: Administración del refugio</p>
+    <!-- Pie de página -->
+    <footer class="pie-pagina">
+        <div class="contenedor">
+            <p>Sistema de Rescate Animal - Proyecto académico UTM</p>
+            <p>Contacto: Administración del refugio</p>
+        </div>
     </footer>
 
 </body>

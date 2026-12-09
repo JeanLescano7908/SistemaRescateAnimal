@@ -230,3 +230,326 @@ textarea.form-control {
         width: 100%;
     }
 }
+
+
+
+/* --------------------------------------------------
+   ACTIVIDAD 6 - DISEÑO ADAPTABLE Y LAYOUT
+   Sistema de Control de Rescate y Adopción Animal
+   -------------------------------------------------- */
+
+/* 8. Encabezado del sistema */
+
+.encabezado {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 24px 0;
+}
+
+.encabezado h1 {
+    margin: 0 0 8px;
+    font-size: 2rem;
+}
+
+.encabezado p {
+    margin: 0;
+}
+
+/* 9. Menú de navegación mediante Flexbox */
+
+.navegacion {
+    background-color: var(--color-secundario);
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.menu a {
+    color: var(--color-blanco);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: var(--radio-borde);
+    text-align: center;
+}
+
+.menu a:hover,
+.menu a[aria-current="page"] {
+    background-color: var(--color-primario);
+}
+
+.menu a:focus {
+    outline: 2px solid var(--color-blanco);
+    outline-offset: 2px;
+}
+
+/* 10. Distribución del contenido principal */
+
+.navegacion+main.contenedor {
+    width: 100%;
+    padding-top: 32px;
+    padding-bottom: 32px;
+}
+
+.seccion.card h2 {
+    margin-top: 0;
+    color: var(--color-primario);
+}
+
+/* Dashboard mediante CSS Grid */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--espaciado);
+}
+
+.dashboard-grid .card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.dashboard-grid .card .btn {
+    margin-top: auto;
+}
+
+/* 11. Distribución del formulario */
+
+.grupo-urgencia {
+    min-width: 0;
+    margin-left: 0;
+    margin-right: 0;
+    padding: var(--espaciado);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+}
+
+.grupo-urgencia legend {
+    font-weight: bold;
+}
+
+.opciones-urgencia {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.opciones-urgencia label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+/* 12. Tabla de rescates */
+
+.tabla-rescates {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin-top: 20px;
+}
+
+.tabla-rescates caption {
+    font-weight: bold;
+    color: var(--color-primario);
+    padding-bottom: 12px;
+}
+
+.tabla-rescates th,
+.tabla-rescates td {
+    border: 1px solid var(--color-borde);
+    padding: 12px;
+    text-align: left;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+.tabla-rescates th {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+}
+
+.tabla-rescates tbody tr:nth-child(even) {
+    background-color: var(--color-fondo);
+}
+
+.tabla-rescates tbody tr:hover {
+    background-color: #e2e8f0;
+}
+
+.tabla-rescates th:nth-child(1) {
+    width: 12%;
+}
+
+.tabla-rescates th:nth-child(2) {
+    width: 18%;
+}
+
+.tabla-rescates th:nth-child(3) {
+    width: 20%;
+}
+
+.tabla-rescates th:nth-child(4) {
+    width: 15%;
+}
+
+.tabla-rescates th:nth-child(5) {
+    width: 35%;
+}
+
+/* 13. Pie de página */
+
+.pie-pagina {
+    background-color: var(--color-secundario);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 16px 0;
+}
+
+.pie-pagina p {
+    margin: 4px 0;
+}
+
+/* 14. Media Queries: adaptación a tablets */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .encabezado h1 {
+        font-size: 1.75rem;
+    }
+
+    .dashboard-grid {
+        gap: 12px;
+    }
+
+    .tabla-rescates th,
+    .tabla-rescates td {
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+
+    .tabla-rescates .badge {
+        padding: 4px 8px;
+    }
+}
+
+/* 15. Media Queries: adaptación a celulares */
+
+@media (max-width: 767px) {
+
+    .encabezado {
+        padding: 16px 0;
+    }
+
+    .encabezado h1 {
+        font-size: 1.5rem;
+    }
+
+    .encabezado p {
+        font-size: 0.9rem;
+    }
+
+    /* Navegación vertical */
+
+    .menu {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .menu a {
+        width: 100%;
+    }
+
+    /* Dashboard de una sola columna */
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-grid .btn {
+        width: 100%;
+    }
+
+    /* Formulario adaptable */
+
+    .opciones-urgencia {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .form-control {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Tabla adaptable sin desplazamiento horizontal */
+
+    .tabla-rescates,
+    .tabla-rescates tbody,
+    .tabla-rescates tr,
+    .tabla-rescates td {
+        display: block;
+        width: 100%;
+    }
+
+    .tabla-rescates caption {
+        display: block;
+        width: 100%;
+    }
+
+    .tabla-rescates thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    .tabla-rescates tbody tr {
+        margin-bottom: 16px;
+        border: 1px solid var(--color-borde);
+        border-radius: var(--radio-borde);
+        background-color: var(--color-blanco);
+    }
+
+    .tabla-rescates td {
+        display: grid;
+        grid-template-columns: minmax(0, 40%) minmax(0, 1fr);
+        align-items: center;
+        gap: 8px;
+        border: none;
+        border-bottom: 1px solid var(--color-borde);
+        padding: 10px;
+        text-align: left;
+    }
+
+    .tabla-rescates td::before {
+        content: attr(data-label);
+        font-weight: bold;
+        color: var(--color-primario);
+    }
+
+    .tabla-rescates td:last-child {
+        border-bottom: none;
+    }
+
+    .tabla-rescates td .badge {
+        justify-self: start;
+    }
+
+    .pie-pagina {
+        font-size: 0.875rem;
+    }
+}

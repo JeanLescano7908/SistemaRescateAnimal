@@ -5,23 +5,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inicio - Sistema de Rescate Animal</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>Sistema de Control de Rescate y Adopción Animal</h1>
-        <p>Plataforma de apoyo al rescate y adopción responsable de animales.</p>
+    <!-- Encabezado del sistema -->
+    <header class="encabezado">
+        <div class="contenedor">
+            <h1>Sistema de Control de Rescate y Adopción Animal</h1>
+            <p>Plataforma de apoyo al rescate y adopción responsable de animales.</p>
+        </div>
     </header>
 
-    <nav aria-label="Navegación principal">
-        <a href="index.html">Inicio</a> |
-        <a href="reportar.html">Reportar rescate</a> |
-        <a href="rescates.html">Ver rescates</a>
+    <!-- Menú de navegación -->
+    <nav class="navegacion" aria-label="Navegación principal">
+        <div class="contenedor menu">
+            <a href="index.html" aria-current="page">Inicio</a>
+            <a href="reportar.html">Reportar rescate</a>
+            <a href="rescates.html">Ver rescates</a>
+        </div>
     </nav>
 
-    <main>
-        <section>
+    <!-- Contenido principal -->
+    <main class="contenedor">
+
+        <section class="seccion card">
             <h2>Bienvenido al sistema</h2>
             <p>
                 Este sistema permite registrar reportes de animales
@@ -29,26 +38,38 @@
             </p>
         </section>
 
-        <section>
+        <section class="seccion">
             <h2>Resumen del refugio</h2>
 
-            <article>
-                <h3>Reportes de rescate</h3>
-                <p>Consulta los casos de animales reportados.</p>
-                <a href="rescates.html">Consultar rescates</a>
-            </article>
+            <div class="dashboard-grid">
 
-            <article>
-                <h3>Nuevo reporte</h3>
-                <p>Registra información sobre un animal que necesita ayuda.</p>
-                <a href="reportar.html">Crear reporte</a>
-            </article>
+                <article class="card">
+                    <h3>Reportes de rescate</h3>
+                    <p>Consulta los casos de animales reportados.</p>
+                    <a href="rescates.html" class="btn btn-secundario">
+                        Consultar rescates
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>Nuevo reporte</h3>
+                    <p>Registra información sobre un animal que necesita ayuda.</p>
+                    <a href="reportar.html" class="btn btn-primario">
+                        Crear reporte
+                    </a>
+                </article>
+
+            </div>
         </section>
+
     </main>
 
-    <footer>
-        <p>Sistema de Rescate Animal - Proyecto académico UTM</p>
-        <p>Contacto: Administración del refugio</p>
+    <!-- Pie de página -->
+    <footer class="pie-pagina">
+        <div class="contenedor">
+            <p>Sistema de Rescate Animal - Proyecto académico UTM</p>
+            <p>Contacto: Administración del refugio</p>
+        </div>
     </footer>
 
 </body>

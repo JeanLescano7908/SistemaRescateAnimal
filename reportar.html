@@ -5,73 +5,92 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reportar rescate - Sistema de Rescate Animal</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>Sistema de Control de Rescate y Adopción Animal</h1>
-        <p>Registro de nuevos reportes de rescate.</p>
+    <!-- Encabezado del sistema -->
+    <header class="encabezado">
+        <div class="contenedor">
+            <h1>Sistema de Control de Rescate y Adopción Animal</h1>
+            <p>Registro de nuevos reportes de rescate.</p>
+        </div>
     </header>
 
-    <nav aria-label="Navegación principal">
-        <a href="index.html">Inicio</a> |
-        <a href="reportar.html">Reportar rescate</a> |
-        <a href="rescates.html">Ver rescates</a>
+    <!-- Menú de navegación -->
+    <nav class="navegacion" aria-label="Navegación principal">
+        <div class="contenedor menu">
+            <a href="index.html">Inicio</a>
+            <a href="reportar.html" aria-current="page">Reportar rescate</a>
+            <a href="rescates.html">Ver rescates</a>
+        </div>
     </nav>
 
-    <main>
-        <section>
+    <!-- Contenido principal -->
+    <main class="contenedor">
+
+        <section class="seccion card">
             <h2>Formulario de reporte de rescate</h2>
             <p>Complete los siguientes campos para describir el caso.</p>
 
             <form action="#" method="get">
 
-                <p>
+                <div class="form-grupo">
                     <label for="titulo">Nombre o título del caso:</label>
-                    <input type="text" id="titulo" name="titulo" required>
-                </p>
+                    <input class="form-control" type="text" id="titulo" name="titulo" required>
+                </div>
 
-                <p>
+                <div class="form-grupo">
                     <label for="categoria">Categoría del animal:</label>
-                    <select id="categoria" name="categoria" required>
+                    <select class="form-control" id="categoria" name="categoria" required>
                         <option value="">Seleccione una categoría</option>
                         <option value="perro">Perros</option>
                         <option value="gato">Gatos</option>
                         <option value="fauna">Fauna Silvestre</option>
                     </select>
-                </p>
+                </div>
 
-                <fieldset>
+                <fieldset class="form-grupo grupo-urgencia">
                     <legend>Urgencia médica:</legend>
 
-                    <input type="radio" id="alta" name="urgencia" value="alta" required>
-                    <label for="alta">Alta</label>
+                    <div class="opciones-urgencia">
 
-                    <input type="radio" id="media" name="urgencia" value="media">
-                    <label for="media">Media</label>
+                        <label>
+                            <input type="radio" id="alta" name="urgencia" value="alta" required>
+                            <span class="badge badge-alta">Alta</span>
+                        </label>
 
-                    <input type="radio" id="baja" name="urgencia" value="baja">
-                    <label for="baja">Baja</label>
+                        <label>
+                            <input type="radio" id="media" name="urgencia" value="media">
+                            <span class="badge badge-media">Media</span>
+                        </label>
+
+                        <label>
+                            <input type="radio" id="baja" name="urgencia" value="baja">
+                            <span class="badge badge-baja">Baja</span>
+                        </label>
+
+                    </div>
                 </fieldset>
 
-                <p>
+                <div class="form-grupo">
                     <label for="descripcion">Descripción del estado del animal:</label>
-                    <textarea id="descripcion" name="descripcion" rows="5" cols="40" required></textarea>
-                </p>
+                    <textarea class="form-control" id="descripcion" name="descripcion" rows="5" required></textarea>
+                </div>
 
-                <p>
-                    <button type="submit">Enviar reporte</button>
-                    <button type="reset">Limpiar formulario</button>
-                </p>
+                <div class="grupo-botones">
+                    <button class="btn btn-primario" type="submit">Enviar reporte</button>
+                    <button class="btn btn-secundario" type="reset">Limpiar formulario</button>
+                </div>
 
             </form>
         </section>
 
-        <section>
+        <section class="seccion">
             <h2>Información importante</h2>
 
-            <article>
+            <article class="card">
                 <h3>Atención de emergencias</h3>
                 <p>
                     Los casos de urgencia alta deben recibir atención
@@ -79,11 +98,15 @@
                 </p>
             </article>
         </section>
+
     </main>
 
-    <footer>
-        <p>Sistema de Rescate Animal - Proyecto académico UTM</p>
-        <p>Contacto: Administración del refugio</p>
+    <!-- Pie de página -->
+    <footer class="pie-pagina">
+        <div class="contenedor">
+            <p>Sistema de Rescate Animal - Proyecto académico UTM</p>
+            <p>Contacto: Administración del refugio</p>
+        </div>
     </footer>
 
 </body>
