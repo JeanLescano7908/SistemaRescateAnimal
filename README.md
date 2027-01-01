@@ -155,6 +155,15 @@ mediante Postman y se comprobó el almacenamiento,
 la actualización y la eliminación de registros mediante
 la consola de administración H2.
 
+### Validación de campos obligatorios
+
+Se realizó una prueba adicional mediante Postman, enviando
+una solicitud POST a /rescates con el campo titulo vacío.
+
+El servidor respondió con el código HTTP 400 Bad Request,
+comprobando el funcionamiento de las validaciones
+implementadas mediante Jakarta Validation (@NotBlank y @Valid).
+
 ### Control de versiones
 
 El desarrollo del backend se realizó en la rama
